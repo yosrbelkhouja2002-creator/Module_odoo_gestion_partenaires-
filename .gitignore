@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Odoo
+*.log
+*.db
+.odoo*
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

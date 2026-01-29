@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Vue Liste Fournisseurs -->
+    <record id="view_fournisseur_tree" model="ir.ui.view">
+        <field name="name">gestion.fournisseur.tree</field>
+        <field name="model">gestion.fournisseur</field>
+        <field name="arch" type="xml">
+            <tree string="Fournisseurs">
+                <field name="name"/>
+                <field name="email"/>
+                <field name="phone"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Vue Formulaire Fournisseur -->
+    <record id="view_fournisseur_form" model="ir.ui.view">
+        <field name="name">gestion.fournisseur.form</field>
+        <field name="model">gestion.fournisseur</field>
+        <field name="arch" type="xml">
+            <form string="Fournisseur">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="email"/>
+                        </group>
+                        <group>
+                            <field name="phone"/>
+                            <field name="address"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Clients associés">
+                            <field name="client_ids">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="email"/>
+                                    <field name="phone"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>
